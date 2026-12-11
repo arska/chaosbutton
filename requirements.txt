@@ -14,7 +14,7 @@ charset-normalizer==3.5.3
     # via requests
 google-auth==2.63.5
     # via kubernetes
-idna==3.21
+idna==3.22
     # via requests
 kubernetes==35.0.0
     # via -r requirements.in
